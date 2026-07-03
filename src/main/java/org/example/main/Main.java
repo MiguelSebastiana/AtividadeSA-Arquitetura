@@ -11,7 +11,7 @@ public class Main {
 
             roteador.irPara(Destinos.MENU_INICIAL, null);
         }catch (Exception e){
-            System.out.println("Erro fatal no sistema!");
+            System.out.println("Erro fatal no sistema !");
         }
     }
 }
